@@ -1,0 +1,10 @@
+.DS_Store
+/build/
+# Fetched by scripts/fetch_lcmodhub.sh. No licence: do not commit.
+/Vendor/
+# Signing material and personal notes
+*.ipa
+*.mobileprovision
+*.p12
+*.cer
+*.local.md

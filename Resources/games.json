@@ -1,0 +1,10 @@
+{
+  "games": [
+    { "appId": 2868840, "name": "Slay the Spire 2", "aliases": ["slay the spire 2", "slay the spire ii", "sts2", "杀戮尖塔2"], "modPaths": ["mods", "data/game/mods"] },
+    { "appId": 294100, "name": "RimWorld", "aliases": ["rimworld", "边缘世界", "port17"], "modPaths": ["Mods", "game/Mods", "RimWorld/Mods"] },
+    { "appId": 262060, "name": "Darkest Dungeon", "aliases": ["darkest dungeon", "暗黑地牢"], "modPaths": ["DarkestDungeon/mods", "mods"] },
+    { "appId": 1942280, "name": "Brotato", "aliases": ["brotato", "土豆兄弟"], "modPaths": ["mods"] },
+    { "appId": 457140, "name": "Oxygen Not Included", "aliases": ["oxygen not included", "缺氧"], "modPaths": ["mods"] },
+    { "appId": 250900, "name": "The Binding of Isaac: Rebirth", "aliases": ["the binding of isaac", "binding of isaac", "以撒的结合"], "modPaths": ["mods"] }
+  ]
+}
